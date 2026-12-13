@@ -21,3 +21,5 @@ Here are some ideas to get you started:
 ## Current Projects
 - 📌 **[Hostern](https://github.com/dingxyang/Hostern)** - macOS 终端管理工具
 - 🚀 **[Mibivu](https://github.com/dingxyang/mibivu)** - macOS 单应用性能录制器
+- 🌐 **[PockTran](https://github.com/dingxyang/pocktran)** - macOS 菜单栏翻译工具
+- 🧪 **[req-twig](https://github.com/dingxyang/req-twig)** - 本地 API 测试工具
